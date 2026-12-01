@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Onefly's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 2825, Total Commits  (last year) : 1492, Total PRs: 733, Total Issues: 87, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 2842, Total Commits  (last year) : 1492, Total PRs: 748, Total Issues: 87, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 5.158339220035709;
+        stroke-dashoffset: 5.149319057976324;
       }
     }
   
@@ -178,7 +178,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >733</text>
+      >748</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
