@@ -26,3 +26,4 @@
 - **Agent 工程与基础设施**：Agent loop、工具编排、上下文与记忆、沙箱生命周期，以及生产级可靠性。
 - **云原生开源**：围绕 Go / Kubernetes 参与 AgentCube、Karmada 等上游项目。
 - **量化与风险工程**：面向 Web3 市场构建 Agent 驱动的研究流水线、异常检测与自动化风控。
+- **Tosky**：运营 [tosky.io](https://tosky.io/) —— 面向 Claude Code、Codex 与 DeepSeek 的 AI API 网关，基于 [Sub2API](https://github.com/ranxi2001/sub2api) 开源分支。
